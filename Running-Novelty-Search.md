@@ -31,9 +31,9 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 
 3. Double click Chromaria.exe
 
-4. Press 'o' on your keyboard to start the run
+4. Press 'o' on your keyboard to start the run. Successful planters will be stored in a new folder called "planters".
 
-5. Click the 'x' in the upper right corner to exit
+5. Click the 'x' in the upper right corner to exit.
 
 6. Optionally, copy chromaria-params.txt and save it somewhere memorable - if you modify the Creature Options section of this file and then use it for another run mode, individuals' behaviors may be different during replay or open evolution than when they were initially evolved.
 
