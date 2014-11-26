@@ -1,23 +1,23 @@
 Note: before attempting to run novelty search, please read the Chromaria Experiment section of [the introductory Chromaria paper](http://eplex.cs.ucf.edu/publications/2014/chromaria-alife14). 
 
-Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded body and separate CPPN brain. 
+Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded morphology and separate CPPN controller. 
 
-These instructions will show you how to use Chromaria's built-in novelty search to find a suitable controller CPPN.
+These instructions will show you how to use Chromaria's built-in novelty search to find a suitable controller CPPN for an existing morphology.
 
 # Prerequisites
-* An XML file containing a body CPPN
+* .xml file containing a morphology CPPN
 
-(Note: 2 sample bodies are included in chromaria/cppns)
+(Note: 2 sample morphology are included in chromaria/cppns)
 
 # Instructions
 1. Edit Chromaria-params.txt
-	- Make sure Run Mode is set to New Novelty Search (uncheck any other Run Mode options)
-	- Review the Novelty Search section and adjust the default parameters  necessary
-	- In the Initial Seed section, edit Morphology to be the body CPPN filename
-	- Advanced users may additionally want to fine tune the following sections: Behavior Vector Weights, General World Configuration, CPPN Activation Function Selection Probabilities, Creature Options, and Default NEAT Parameters.
+	- Make sure Run Mode is set to "New novelty search" (uncheck any other Run Mode options)
+	- Review the Novelty Search section and optionally adjust the default parameters
+	- In the Initial Seed section, set Morphology to the appropriate filename
+	- Advanced users may optionally want to fine tune the following sections: Behavior Vector Weights, General World Configuration, CPPN Activation Function Selection Probabilities, Creature Options, and Default NEAT Parameters.
 
 2. Make sure the following files are in the same directory as Chromaria.exe:
-	- the .xml file containing the body CPPN
+	- .xml file containing the morphology CPPN
 	- chromaria-params.txt
 	- Lidgren.Network.dll
 	- MonoGame.Framework.dll
