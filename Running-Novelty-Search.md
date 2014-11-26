@@ -35,9 +35,11 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 
 5. Click the 'x' in the upper right corner to exit
 
-6. Check the results using the [Replay One Individual](https://github.com/lsoros/chromaria/wiki/Replaying-One-Individual) option
+6. Optionally, copy chromaria-params.txt and save it somewhere memorable - if you modify the Creature Options section of this file and then use it for another run mode, individuals' behaviors may be different during replay or open evolution than when they were initially evolved.
 
-7. Optionally, copy chromaria-params.txt and save it somewhere memorable - if you modify the Creature Options section of this file and then use it to run Novelty Search, individuals' behaviors may be different during replay than when they were evolved
+7. Check the results using the [Replay One Individual](https://github.com/lsoros/chromaria/wiki/Replaying-One-Individual) option.
+
+8. Select a controller and [run open evolution](https://github.com/lsoros/chromaria/wiki/Running-Open-Evolution). 
 
 # Troubleshooting
 * Are the files listed in step 2 in the same folder as Chromaria.exe?:
