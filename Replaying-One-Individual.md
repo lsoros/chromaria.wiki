@@ -12,8 +12,8 @@ This mode will allow you to replay one individual without any other Chromarians 
 	- In the Initial Seed section, set the Morphology and Controller filenames to match the CPPNs you'd like to replay
 
 2. Make sure the following files are in the same directory as Chromaria.exe:
-	- the .xml file containing the morphology CPPN
-	- the .xml file containing the controller CPPN
+	- The .xml file containing the morphology CPPN
+	- The .xml file containing the controller CPPN
 	- chromaria-params.txt
 	- Lidgren.Network.dll
 	- MonoGame.Framework.dll
