@@ -35,7 +35,7 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 
 5. Click the 'x' in the upper right corner to exit
 
-6. Check the results using the Replay One Individual option
+6. Check the results using the [Replay One Individual](https://github.com/lsoros/chromaria/wiki/Replaying-One-Individual) option
 
 7. Optionally, copy chromaria-params.txt and save it somewhere memorable - if you modify the Creature Options section of this file and then use it to run Novelty Search, individuals' behaviors may be different during replay than when they were evolved
 
