@@ -10,9 +10,9 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 
 # Instructions
 1. Edit Chromaria-params.txt
-* Make sure the run mode is set to New Novelty Search (unchecked any other run modes)
-* Review the Novelty Search section and adjust the default parameters as necessary
-* Advanced users may additionally want to fine tune the CPPN Activation Function Probabilities, Creature Options, Default NEAT Parameters, General World, and Behavior Vector Weights sections.
+	- Make sure the run mode is set to New Novelty Search (unchecked any other run modes)
+	- Review the Novelty Search section and adjust the default parameters as necessary
+	- Advanced users may additionally want to fine tune the CPPN Activation Function Probabilities, Creature Options, Default NEAT Parameters, General World, and Behavior Vector Weights sections.
 
 2. Double check that the body CPPN's XML file is in the same folder as Chromaria.exe an Chromaria - params.txt
 
