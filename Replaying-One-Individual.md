@@ -32,6 +32,6 @@ This mode will allow you to replay one individual without any other Chromarians 
 5. Click the 'x' in the upper right corner to exit when you are finished
 
 # Troubleshooting
-* Are the files listed in step 2 in the same folder as Chromaria.exe?
+* Are the files listed in step 1 in the same folder as Chromaria.exe?
 * Check the Initial Seed section of chromaria-params.txt. Is there a typo in either of the .xml file names?
 * If you still have problems after checking the above conditions, email Lisa: lsoros at cs.ucf.edu.
