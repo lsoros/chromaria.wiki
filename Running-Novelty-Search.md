@@ -10,13 +10,7 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 (Note: 2 sample morphology are included in chromaria/cppns)
 
 # Instructions
-1. Edit Chromaria-params.txt
-	- Make sure Run Mode is set to "New novelty search" (uncheck any other Run Mode options)
-	- Review the Novelty Search section and optionally adjust the default parameters
-	- In the Initial Seed section, set Morphology to the appropriate filename
-	- Advanced users may optionally want to fine tune the following sections: Behavior Vector Weights, General World Configuration, CPPN Activation Function Selection Probabilities, Creature Options, and Default NEAT Parameters.
-
-2. Make sure the following files are in the same directory as Chromaria.exe:
+1. Make sure the following files are in the same directory as Chromaria.exe:
 	- .xml file containing the morphology CPPN
 	- chromaria-params.txt
 	- Lidgren.Network.dll
@@ -28,6 +22,12 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 	- SharpDX.XAudio2.xml
 	- SharpDX.xml
 	- Tao.Sdl.dll
+
+2. Edit Chromaria-params.txt
+	- Make sure Run Mode is set to "New novelty search" (uncheck any other Run Mode options)
+	- Review the Novelty Search section and optionally adjust the default parameters
+	- In the Initial Seed section, set Morphology to the appropriate filename
+	- Advanced users may optionally want to fine tune the following sections: Behavior Vector Weights, General World Configuration, CPPN Activation Function Selection Probabilities, Creature Options, and Default NEAT Parameters.
 
 3. Double click Chromaria.exe
 
@@ -42,6 +42,6 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 8. Select a controller and [run open evolution](https://github.com/lsoros/chromaria/wiki/Running-Open-Evolution). 
 
 # Troubleshooting
-* Are the files listed in step 2 in the same folder as Chromaria.exe?:
+* Are the files listed in step 1 in the same folder as Chromaria.exe?
 * Check the Initial Seed section of chromaria-params.txt. Is there a typo in the .xml file names?
 * If you still have problems after checking the above conditions, email Lisa: lsoros at cs.ucf.edu.
