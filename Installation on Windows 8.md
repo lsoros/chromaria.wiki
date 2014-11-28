@@ -14,14 +14,10 @@ It is possible that some of these components may already be installed on your sy
 
 2. Install Mono using the [Windows Installer](http://www.mono-project.com/download/#download-win) (includes GTK# and other dependencies)
 
-3. Install the binaries for MonoGame:
-	- Download the [NuGet](http://nuget.org/nuget.exe) command-line utility
-	- Open a command line terminal
-	- Navigate to the directory containing nuget.exe (probably Downloads)
-	- Type 'nuget install MonoGame.Binaries -Version 3.2.0'
-	- Wait for the installer to finish - it may look like it isn't doing anything for a minute
-	- There will now be a new folder called MonoGame.Binaries.3.2.0 in the same folder as nuget.exe
-	- Copy the contents of MonoGame.Binaries.3.2.0/build/net40 into the Chromaria project's lib folder
+You should now be able to run the executable included in the build folder. 
+See the following guides for runtime instructions:
+* [Novelty Search](https://github.com/lsoros/chromaria/wiki/Running-Novelty-Search)
+* [Open Evolution](https://github.com/lsoros/chromaria/wiki/Running-Open-Evolution)
 
 # Troubleshooting
 Need help getting set up? Email Lisa: lsoros at cs.ucf.edu.
