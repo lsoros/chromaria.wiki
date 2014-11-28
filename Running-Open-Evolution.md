@@ -6,7 +6,7 @@ Chromaria's Open Evolution mode requires a preexisting _initial seed_, which inc
 * .xml file containing a morphology CPPN
 * .xml file containing a controller CPPN (i.e. one evolved via novelty search)
 
-(Note: sample morphologies and controllers are included in chromaria/Genomes.)
+(Note: sample morphologies and controllers are included in the Genomes folder.)
 
 # Instructions
 1. Make sure the following files are in the same directory as Chromaria.exe:
