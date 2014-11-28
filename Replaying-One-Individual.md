@@ -4,7 +4,7 @@ This mode will allow you to replay one individual without any other Chromarians 
 * .xml file containing a morphology CPPN
 * .xml file containing a controller CPPN (i.e. one evolved via novelty search)
 
-(Note: 2 sample morphologies with matching sample controllers are included in chromaria/Genomes)
+(Note: Sample morphologies and matching controllers are included in the Genomes folder.)
 
 # Instructions
 1. Make sure the following files are in the same directory as Chromaria.exe:
