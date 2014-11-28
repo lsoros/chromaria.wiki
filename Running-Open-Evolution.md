@@ -24,6 +24,7 @@ Chromaria's Open Evolution mode requires a preexisting _initial seed_, which inc
 	- Tao.Sdl.dll
 
 2. Edit Chromaria-params.txt
+	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "New evolution run" (uncheck any other Run Mode options)
 	- In the Initial Seed section, set the Morphology and Controller filenames appropriately
 	- Review the Main Loop Options section and optionally adjust the default parameters
