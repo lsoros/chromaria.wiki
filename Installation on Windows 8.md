@@ -6,7 +6,6 @@ It is possible that some of these components may already be installed on your sy
 
 * [Microsoft .NET](http://www.microsoft.com/net) 4.0
 * [Mono](http://www.mono-project.com/) 3.2+
-* [MonoGame](http://www.monogame.net/) 3.2
 
 # Instructions
 
