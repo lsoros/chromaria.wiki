@@ -32,6 +32,15 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 8. Select a controller and [run open evolution](https://github.com/lsoros/chromaria/wiki/Running-Open-Evolution). 
 
 # Troubleshooting
-* Are the files listed in step 1 in the same folder as Chromaria.exe?
+* Check the build folder for the following components:
+	- Content/Vera.xnb
+	- Genomes folder
+	- Chromaria.exe
+	- chromaria-params.txt
+	- Lidgren.Network.dll
+	- MonoGame.Framework.dll
+	- OpenTK.dll
+	- Tao.Sdl.dll
+* Does build/Genome contain a morphology CPPNs for the intial seed?
 * Check the Initial Seed section of chromaria-params.txt. Is there a typo in the .xml file names?
 * If you still have problems after checking the above conditions, email Lisa: lsoros at cs.ucf.edu.
