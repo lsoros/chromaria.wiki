@@ -24,6 +24,7 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 	- Tao.Sdl.dll
 
 2. Edit Chromaria-params.txt
+	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "New novelty search" (uncheck any other Run Mode options)
 	- Review the Novelty Search section and optionally adjust the default parameters
 	- In the Initial Seed section, set Morphology to the appropriate filename
