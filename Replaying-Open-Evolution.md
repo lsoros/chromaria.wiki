@@ -5,18 +5,7 @@ This mode will allow you to replay an open evolution run after it has finished, 
 * chromaria-params.txt from the run to be replayed
 
 # Instructions
-1. Make sure the following files are in the same directory as Chromaria.exe:
-	- Folder of log files
-	- chromaria-params.txt
-	- Lidgren.Network.dll
-	- MonoGame.Framework.dll
-	- OpenTK.dll
-	- SharpDX.Direct3D.xml
-	- SharpDX.DXGI.xml
-	- SharpDX.MediaFoundation.xml
-	- SharpDX.XAudio2.xml
-	- SharpDX.xml
-	- Tao.Sdl.dll
+1. Navigate to the build folder
 
 2. Open the folder of log files. It will be filed with a series of integer-numbered _snapshot folders_. 
 
