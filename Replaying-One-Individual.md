@@ -30,6 +30,6 @@ This mode will allow you to replay one individual without any other Chromarians 
 	- MonoGame.Framework.dll
 	- OpenTK.dll
 	- Tao.Sdl.dll
-* Does build/Genome contain morphology and controller CPPNs for the intial seed?
+* Does build/Genome contain morphology and controller CPPNs for the individual to be replayed?
 * Check the Initial Seed section of chromaria-params.txt. Is there a typo in either of the .xml file names?
 * If you still have problems after checking the above conditions, email Lisa: lsoros at cs.ucf.edu.
