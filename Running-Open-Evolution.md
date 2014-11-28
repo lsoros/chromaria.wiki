@@ -1,12 +1,12 @@
 Before attempting to run novelty search, please read the Chromaria Experiment section of [the introductory Chromaria paper](http://eplex.cs.ucf.edu/publications/2014/chromaria-alife14). 
 
-Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded morphology and separate CPPN controller. Currently, the only available morphologies are included in chromaria/cppns. Matching controllers can also be found in chromaria/cppns, or they can be evolved using [novelty search](https://github.com/lsoros/chromaria/wiki/Running-Novelty-Search).
+Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded morphology and separate CPPN controller. Currently, the only available morphologies are included in the Genomes folder. Matching controllers can be found in the folder, though alternately new controllers can be evolved using [novelty search](https://github.com/lsoros/chromaria/wiki/Running-Novelty-Search).
 
 # Prerequisites
 * .xml file containing a morphology CPPN
 * .xml file containing a controller CPPN (i.e. one evolved via novelty search)
 
-(Note: sample morphologies and controllers are included in the Genomes folder.)
+(Note: Sample morphologies and controllers are included in the Genomes folder.)
 
 # Instructions
 1. Make sure the following files are in the same directory as Chromaria.exe:
