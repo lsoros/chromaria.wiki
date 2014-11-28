@@ -22,6 +22,7 @@ This mode will allow you to replay one individual without any other Chromarians 
 	- Tao.Sdl.dll
 
 2. Edit Chromaria-params.txt
+	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "Replay one individual" (uncheck any other Run Mode options)
 	- In the Initial Seed section, set the Morphology and Controller filenames to match the CPPNs you'd like to replay
 
