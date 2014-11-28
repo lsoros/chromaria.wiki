@@ -10,18 +10,7 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 (Note: sample morphologies are included in the Genomes folder.)
 
 # Instructions
-1. Make sure the following files are in the same directory as Chromaria.exe:
-	- .xml file containing the morphology CPPN
-	- chromaria-params.txt
-	- Lidgren.Network.dll
-	- MonoGame.Framework.dll
-	- OpenTK.dll
-	- SharpDX.Direct3D.xml
-	- SharpDX.DXGI.xml
-	- SharpDX.MediaFoundation.xml
-	- SharpDX.XAudio2.xml
-	- SharpDX.xml
-	- Tao.Sdl.dll
+1. Navigate to the build folder
 
 2. Edit Chromaria-params.txt
 	- **Do not use Notepad.** The file will display incorrectly.
