@@ -23,6 +23,7 @@ This mode will allow you to replay an open evolution run after it has finished, 
 3. Select a snapshot folder number from which to start the replay.
 
 4. Edit Chromaria-params.txt
+	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "Replay existing run" (uncheck any other Run Mode options)
 	- In the Replay Options section, edit the snapshot folder number
 	- **DO NOT** modify any other parameter settings. Doing so will result in inaccurate replay.
