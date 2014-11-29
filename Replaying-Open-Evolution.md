@@ -15,9 +15,9 @@ This mode will allow you to replay an open evolution run after it has finished, 
 	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "Replay existing run" (uncheck any other Run Mode options)
 	- In the Replay Options section, edit the snapshot folder number
-	- **DO NOT** modify any other parameter settings. Doing so will result in inaccurate replay.
+	- **Do not modify any other parameter settings.** Doing so will result in inaccurate replay.
 
-5. Double click Chromaria.exe
+5. Double click Chromaria.exe. It may take awhile (up to 30 seconds) for the replay to start.
 
 6. Press 'o' on your keyboard to start the run. You may pause at any time by pressing 'p', and un-pausing by pressing 'o' again.
 
