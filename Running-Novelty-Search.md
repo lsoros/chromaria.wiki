@@ -2,7 +2,7 @@ Before attempting to run novelty search, please read the Chromaria Experiment se
 
 Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded morphology and separate CPPN controller. 
 
-These instructions will show you how to use Chromaria's built-in novelty search to find a suitable controller CPPN for an existing morphology (either one of the included samples or a morphology generated through the [Seed Generator](https://github.com/lsoros/seed-generator).
+These instructions will show you how to use Chromaria's built-in novelty search to find a suitable controller CPPN for an existing morphology (either one of the included samples or a morphology generated through the [Seed Generator](https://github.com/lsoros/seed-generator)).
 
 # Prerequisites
 * .xml file containing a morphology CPPN
