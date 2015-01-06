@@ -1,6 +1,6 @@
 Before attempting to run open evolution, please read the Chromaria Experiment section of [the introductory Chromaria paper](http://eplex.cs.ucf.edu/publications/2014/chromaria-alife14). 
 
-Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded morphology and separate CPPN controller. Starter morphologies are included in the Genomes folder, or alternately new morphologies can be evolved using the [Seed Generator](https://github.com/lsoros/seed-generator). Matching controllers can be found in the folder, though alternately new controllers can be evolved using [novelty search](https://github.com/lsoros/chromaria/wiki/Running-Novelty-Search).
+Chromaria's Open Evolution mode requires a preexisting _initial seed_, which includes a CPPN-encoded morphology and separate CPPN controller. The [Seed Generator](https://github.com/lsoros/seed-generator) can be used to interactively evolve new morphologies, followed by a [novelty search](https://github.com/lsoros/chromaria/wiki/Running-Novelty-Search) to find a corresponding controller. Alternately, some premade starter morphologies have been included in the Genomes folder along with matching controllers. 
 
 # Prerequisites
 * .xml file containing a morphology CPPN
