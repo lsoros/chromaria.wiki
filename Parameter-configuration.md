@@ -76,13 +76,12 @@ Each activation function is followed by the probability of selecting that functi
 * Texture width - maximum creature size, in pixels. 
 
 ## Snapshot Options
+* Number of creatures per folder - this value has been determined experimentally. Increasing it substantially will likely result in the Windows file system becoming overwhelmed, potentially crashing your computer. ;)
 
+The other three parameters specify file naming conventions for 1) the individuals found and logged during open evolution and 2) the static background (including all previously planted individuals), which is recorded when a new snapshot is made.
 
 ## Default NEAT Parameters
-
-
-## Visualization Options
-
+See [the HyperNEAT users page](http://eplex.cs.ucf.edu/hyperNEATpage/HyperNEAT.html).
 
 ## Debug Mode Options
-
+These options should all remain unchecked when running non-debug modes.
