@@ -44,16 +44,36 @@ Controls 3 and 4 have yet to be implemented.
 * Minimum creature size - an integer between 0 and 100. If this value is set too low, individuals may become so small that they are not easy to see with the human eye.
 
 ## Replay Options
-
+* Snapshot folder number: indicates at which time point to begin when [Replaying Open Evolution](https://github.com/lsoros/chromaria/wiki/Replaying-Open-Evolution)
 
 ## General World Configuration
+Choose exactly **one** of the following two options:
+* Background generated based on seed morphology
+* Grey striped background - useful for debugging
+
+Initial world height and width should be adjusted to suit your screen. Be careful about these parameters when replaying runs on different machines.
+
+* Color all 4 borders of the world - if this box is checked, the colored border will completely surround the world. Otherwise, only the topmost edge will have a colored border.
+* Color ratio - determines the thickness of the colored border, which is a percentage of the total region height. 
+* Max time steps - maximum lifespan for one individual
 
 
 ## CPPN Activation Function Selection Probabilities
+Parameters for [HyperNEAT](http://eplex.cs.ucf.edu/hyperNEATpage/HyperNEAT.html), the neuroevolution method used in Chromaria. These parameters determine the activation functions for new hidden nodes added via mutation. 
 
+Each type of CPPN has its own list of functions, so you can use different sets of functions and parameters if you'd like.
+
+The following activation functions are supported in Chromaria: Bipolar sigmoid, Error sign, Gaussian, Inverse absolute sigmoid, Modulus, Null function, Plain sigmoid, Reduced sigmoid, Sigmoid approximation, Sign function, Sine, Steepened sigmoid, Steepened sigmoid approximation, Step function. ** Function names must be written exactly as listed, with only the first letter capitalized. **
+
+Each activation function is followed by the probability of selecting that function. Make sure the probabilities within each list sum to 100. 
 
 ## Creature Options
-
+* Required distance from center - the number of body lengths an individual must be from the center to plant successfully, assuming it meets all other criteria. Setting this value to 0 means individuals can plant where they are born without moving at all.
+* Initial heading - value is in radians with range [-3.14, 3.14]. 0 points north. 
+* Rotation speed - value is in degrees.
+* Movement speed - this value is coupled with rotation speed, so if you change it drastically, you may also want to adjust the rotation speed to compensate.
+* Tolerated difference between sensor field contents / body color ratios for planting - range for this number is [0,8], with 0 requiring perfect matching and 8 not requiring any matching at all (any planting attempt succeeds). 
+* Texture width - maximum creature size, in pixels. 
 
 ## Snapshot Options
 
