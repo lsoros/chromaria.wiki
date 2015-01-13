@@ -25,13 +25,23 @@ Choose exactly **one** of the following options:
 * Archive threshold - see the [Novelty Search Users Page](http://eplex.cs.ucf.edu/noveltysearch/userspage/#howtoimplement)
 
 ## Behavior Vector Weights
-
+By default, the three behavior components are given equal weight (1.0) for distance calculations. However, the weights can be changed to make differences on some components more significant than on others. 
 
 ## Initial Seed
-
+File paths for the initial seed components. Paths are relative to the Genomes folder, which is the root folder for all CPPNs. 
 
 ## Main Loop Options
+The binary options in this section are controls for testing the hypotheses presented in [the original Chromaria paper](http://eplex.cs.ucf.edu/publications/2014/chromaria-alife14). 
 
+* Control 1: everyone can plant
+* Control 2: creatures can't see each other
+
+Controls 3 and 4 have yet to be implemented.
+
+* Name of folder containing run logs and morphologies - Chromaria dumps the genome of every individual it finds, along with parent queue and planting attempt information. 
+* Max parent list size - number of individuals that can actively reproduce. 
+* Max number of genomes generated - defines an ending point for the simulation for the sake of consistent experimental setups.
+* Minimum creature size - an integer between 0 and 100. If this value is set too low, individuals may become so small that they are not easy to see with the human eye.
 
 ## Replay Options
 
