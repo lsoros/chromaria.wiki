@@ -16,7 +16,13 @@ Choose exactly **one** of the following options:
 
 
 ## Novelty Search
+* Bidirectional trials - if this box is checked, individuals must pass two trials starting with different initial headings to be considered successful. Otherwise they only have to succeed on one trial.
+* Freeze individuals after they attempt to plant - if this box is checked, individuals are only allowed one planting attempt. Otherwise they are allowed to keep trying to plant even after a failed attempt.
+* Stop novelty after <1000> individuals have been evaluated - if this box is checked, novelty search will run for the amount of time indicated (the value inside the <> can be changed to any positive integer). Otherwise it will run infinitely. 
 
+* Behavior vector update interval - see the [Novelty Search Users Page](http://eplex.cs.ucf.edu/noveltysearch/userspage/#howtoimplement). This number may be lowered to increase performance with the tradeoff that the vector will be less informative.
+* Population size - traditional EA population size
+* Archive threshold - see the [Novelty Search Users Page](http://eplex.cs.ucf.edu/noveltysearch/userspage/#howtoimplement)
 
 ## Behavior Vector Weights
 
