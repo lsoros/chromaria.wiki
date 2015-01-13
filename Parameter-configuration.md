@@ -5,7 +5,7 @@ This page describes all of the options in chromaria-params.txt. Configuring thes
 # Parameters File Format
 The parameters file is split into sections roughly according to run mode / functionality. 
 
-Some parameters have binary values and are preceded by a '[x]'. ** When checking these boxes, make sure to use a lowercase x and remove any extra whitespace. ** Similarly, when unchecking a box, make sure to leave a space where the x  was previously.
+Some parameters have binary values and are preceded by a '[x]'.  **When checking these boxes, make sure to use a lowercase x and remove any extra whitespace.**  Similarly, when unchecking a box, make sure to leave a space where the x  was previously.
 
 ## Run Mode
 Choose exactly **one** of the following options:
