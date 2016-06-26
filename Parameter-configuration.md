@@ -1,7 +1,5 @@
 This page describes all of the options in chromaria-params.txt. Configuring these options will allow you to run a variety of experiments without having to recompile the source code. 
 
-**Do not use Notepad to open the parameters file.** The file may display incorrectly.
-
 # Parameters File Format
 The parameters file is split into sections roughly according to run mode / functionality. 
 
@@ -13,9 +11,8 @@ Choose exactly **one** of the following options:
 * New novelty search - see [Running Novelty Search](https://github.com/lsoros/chromaria/wiki/Running-Novelty-Search)
 * New evolution run - see [Running Open Evolution](https://github.com/lsoros/chromaria/wiki/Running-Open-Evolution)
 * Replay existing run - see [Replaying Open Evolution](https://github.com/lsoros/chromaria/wiki/Replaying-Open-Evolution)
-* Replay one individual - see [Replaying One Individual](https://github.com/lsoros/chromaria/wiki/Replaying-One-Individual)
-* Debug mode (keyboard control)
-
+* Generate stats for visualization
+* Demo individual - see [Replaying One Individual](https://github.com/lsoros/chromaria/wiki/Replaying-One-Individual)
 
 ## Novelty Search
 * Bidirectional trials - if this box is checked, individuals must pass two trials starting with different initial headings to be considered successful. Otherwise they only have to succeed on one trial.
@@ -30,7 +27,7 @@ Choose exactly **one** of the following options:
 By default, the three behavior components are given equal weight (1.0) for distance calculations. However, the weights can be changed to make differences on some components more significant than on others. 
 
 ## Initial Seed
-File paths for the initial seed components. Paths are relative to the Genomes folder, which is the root folder for all CPPNs. 
+File paths for the initial seed components. Paths are relative to the Seeds folder, which is the root folder for all CPPNs. 
 
 ## Main Loop Options
 The binary options in this section are controls for testing the hypotheses presented in [the original Chromaria paper](http://eplex.cs.ucf.edu/publications/2014/chromaria-alife14). 
@@ -84,6 +81,3 @@ The other three parameters specify file naming conventions for 1) the individual
 
 ## Default NEAT Parameters
 See [the HyperNEAT users page](http://eplex.cs.ucf.edu/hyperNEATpage/HyperNEAT.html).
-
-## Debug Mode Options
-These options should all remain unchecked when running non-debug modes.
