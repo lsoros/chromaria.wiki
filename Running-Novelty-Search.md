@@ -13,7 +13,6 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 1. Navigate to the build folder
 
 2. Edit Chromaria-params.txt
-	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "New novelty search" (uncheck any other Run Mode options)
 	- Review the Novelty Search section and optionally adjust the default parameters
 	- In the Initial Seed section, set Morphology to the appropriate filename
@@ -33,14 +32,13 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 
 # Troubleshooting
 * Check the build folder for the following components:
-	- Content/Vera.xnb
-	- Genomes folder
+	- Seeds folder
 	- Chromaria.exe
 	- chromaria-params.txt
 	- Lidgren.Network.dll
 	- MonoGame.Framework.dll
 	- OpenTK.dll
 	- Tao.Sdl.dll
-* Does build/Genome contain a morphology CPPNs for the intial seed?
+* Does build/Seeds contain a morphology CPPN for the intial seed?
 * Check the Initial Seed section of chromaria-params.txt. Is there a typo in the .xml file names?
 * If you still have problems after checking the above conditions, email Lisa: lsoros at cs.ucf.edu.
