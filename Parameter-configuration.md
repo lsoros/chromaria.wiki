@@ -46,14 +46,12 @@ Controls 3 and 4 have yet to be implemented.
 * Snapshot folder number: indicates at which time point to begin when [Replaying Open Evolution](https://github.com/lsoros/chromaria/wiki/Replaying-Open-Evolution)
 
 ## General World Configuration
-Choose exactly **one** of the following two options:
-* Background generated based on seed morphology
-* Grey striped background - useful for debugging
+* Fixed spawn center at center of world - if this option is not selected, individuals will be born near where their parent planted.
+* Load initial background from file - if this option is not selected, a background will be automatically generated to match the color ratios of the seed Chromarian.
 
 Initial world height and width should be adjusted to suit your screen. Be careful about these parameters when replaying runs on different machines.
 
-* Color all 4 borders of the world - if this box is checked, the colored border will completely surround the world. Otherwise, only the topmost edge will have a colored border.
-* Color ratio - determines the thickness of the colored border, which is a percentage of the total region height. 
+* Border thickness - determines the thickness of the colored border, which is a percentage of the total region height. 
 * Max time steps - maximum lifespan for one individual
 
 
