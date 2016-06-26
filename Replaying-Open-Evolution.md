@@ -12,7 +12,6 @@ This mode will allow you to replay an open evolution run after it has finished, 
 3. Select a snapshot folder number from which to start the replay.
 
 4. Edit Chromaria-params.txt
-	- **Do not use Notepad.** The file will display incorrectly.
 	- Make sure Run Mode is set to "Replay existing run" (uncheck any other Run Mode options)
 	- In the Replay Options section, edit the snapshot folder number
 	- **Do not modify any other parameter settings.** Doing so will result in inaccurate replay.
@@ -27,8 +26,7 @@ Repeat steps 3-7 to replay from different points in evolution.
 
 # Troubleshooting
 * Check the build folder for the following components:
-	- Content/Vera.xnb
-	- Genomes folder
+	- Seeds folder
 	- Chromaria.exe
 	- chromaria-params.txt
 	- Lidgren.Network.dll
