@@ -7,7 +7,7 @@ These instructions will show you how to use Chromaria's built-in novelty search 
 # Prerequisites
 * .xml file containing a morphology CPPN
 
-(Note: sample morphologies are included in the Genomes folder.)
+(Note: sample morphologies are included in the Seeds folder.)
 
 # Instructions
 1. Navigate to the build folder
