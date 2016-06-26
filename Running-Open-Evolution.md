@@ -6,7 +6,7 @@ Chromaria's Open Evolution mode requires a preexisting _initial seed_, which inc
 * .xml file containing a morphology CPPN
 * .xml file containing a controller CPPN (i.e. one evolved via novelty search)
 
-(Note: Sample morphologies and controllers are included in the Genomes folder.)
+(Note: Sample morphologies and controllers are included in the Seeds folder.)
 
 # Instructions
 1. Navigate to the build folder
@@ -26,14 +26,13 @@ Chromaria's Open Evolution mode requires a preexisting _initial seed_, which inc
 
 # Troubleshooting
 * Check the build folder for the following components:
-	- Content/Vera.xnb
-	- Genomes folder
+	- Seeds folder
 	- Chromaria.exe
 	- chromaria-params.txt
 	- Lidgren.Network.dll
 	- MonoGame.Framework.dll
 	- OpenTK.dll
 	- Tao.Sdl.dll
-* Does build/Genome contain morphology and controller CPPNs for the initial seed?
+* Does build/Seeds contain morphology and controller CPPNs for the initial seed?
 * Check the Initial Seed section of chromaria-params.txt. Is there a typo in either of the .xml file names?
 * If you still have problems after checking the above conditions, email Lisa: lsoros at cs.ucf.edu.
