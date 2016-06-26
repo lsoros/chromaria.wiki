@@ -23,7 +23,6 @@ This mode will allow you to replay one individual without any other Chromarians 
 # Troubleshooting
 * Check the build folder for the following components:
 	- Seeds folder
-        - Backgrounds folder
 	- Chromaria.exe
 	- chromaria-params.txt
 	- Lidgren.Network.dll
